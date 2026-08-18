@@ -1,3 +1,16 @@
+
+This strategy belongs to https://github.com/3marhassanin/Web-Pentesting-Methodology/blob/main/Recon.md
+and i love this strategy,
+thats why posting here
+
+
+
+
+
+
+
+
+
 ## 🗺️ Table of Contents
 * [Phase 1 — Passive Subdomain Enumeration](#phase-1-—-passive-subdomain-enumeration)
 * [Phase 2 — Active Subdomain Enumeration & Bruteforce](#phase-2-—-active-subdomain-enumeration--bruteforce)
